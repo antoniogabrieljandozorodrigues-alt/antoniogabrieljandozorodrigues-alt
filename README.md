@@ -133,7 +133,7 @@ Projeto de comércio eletrônico desenvolvido com funcionalidades de gerenciamen
 ### 🌐 Contato
 E-mail:antoniogabrieljandozorodrigues@gmail.com
 <p align="left">
-    <a href="https://github.com/SEU_USUARIO">
+    <a href="[https://github.com/SEU_USUARIO](https://github.com/antoniogabrieljandozorodrigues-alt)">
         <img 
             alt="GitHub" 
             title="Meu GitHub" 

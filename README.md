@@ -1,4 +1,4 @@
-# 👨🏻‍💻 Antônio Gabriel
+#  Antônio Gabriel
 
 **`Desenvolvedor Full Stack`**
 

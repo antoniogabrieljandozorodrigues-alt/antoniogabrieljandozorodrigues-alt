@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full Stack`**
 
-Me chamo Antônio Gabriel, tenho 18 anos e sou natural de São José dos Campos, São Paulo. Concluí o ensino médio no Colégio Mainard de Araújo, juntamente com o curso técnico em Desenvolvimento de Sistemas.
+Me chamo Antônio Gabriel, tenho 18 anos e sou natural de São José dos Campos, São Paulo. Concluí o ensino médio no Colégio Alceu Mainard de Araújo, juntamente com o curso técnico em Desenvolvimento de Sistemas.
 
 Atualmente, estou em busca de oportunidades profissionais na área de desenvolvimento de sistemas e software, com o objetivo de iniciar minha graduação em Engenharia de Software.
 
